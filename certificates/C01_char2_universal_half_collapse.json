@@ -1,0 +1,10 @@
+{
+  "certificate_id": "C01_char2_universal_half_collapse",
+  "mode": "SMALL_CHAR_COLLAPSE",
+  "payload": {
+    "char2_universal_threshold": "1/2",
+    "pairs_checked": 300
+  },
+  "sha256": "c1a624da3bfb394197103d46059c4bf5d71ec36ae6686b614f01b86dafdee61a",
+  "verified": true
+}

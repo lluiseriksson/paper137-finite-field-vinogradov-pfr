@@ -1,0 +1,11 @@
+{
+  "certificate_id": "C11_discrete_cauchy_schwarz_and_flattening_Q",
+  "mode": "PFR_FLATTENING_OPTIMIZATION",
+  "payload": {
+    "holds": true,
+    "lhs": "49/400",
+    "rhs": "39/200"
+  },
+  "sha256": "acb4d1fab80b7843dda247e5233f8ba364e8dacb84b29a6335214c32344da5a5",
+  "verified": true
+}

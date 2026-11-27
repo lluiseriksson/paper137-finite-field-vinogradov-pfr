@@ -1,0 +1,10 @@
+{
+  "certificate_id": "C10_pareto_curve_eta_gain_vs_lewko",
+  "mode": "PFR_FLATTENING_OPTIMIZATION",
+  "payload": {
+    "limit_as_theta_to_0_k2": "12/5",
+    "points_verified": 20
+  },
+  "sha256": "ab6c0cd03acc7be64d310981371d448bf45b01c8a058437ac63dc82869d5397f",
+  "verified": true
+}

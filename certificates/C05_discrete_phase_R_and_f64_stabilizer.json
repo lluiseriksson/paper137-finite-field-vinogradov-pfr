@@ -1,0 +1,13 @@
+{
+  "certificate_id": "C05_discrete_phase_R_and_f64_stabilizer",
+  "mode": "DISCRETE_PHASE_AND_COMPOSITE_N",
+  "payload": {
+    "closed_form_triples_checked": 4480,
+    "exact_stabilizer_defect": 2,
+    "f64_m3_h3_dim_U2": 3,
+    "f64_prime_n_bound": 5,
+    "sharp_endpoint_equalities": 44
+  },
+  "sha256": "35eb5c2cac5e99ca231c4b71c5e5175aa89547b1e4cfd16e21ddf9a9f4b9b05a",
+  "verified": true
+}

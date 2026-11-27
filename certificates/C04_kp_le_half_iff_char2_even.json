@@ -1,0 +1,35 @@
+{
+  "certificate_id": "C04_kp_le_half_iff_char2_even",
+  "mode": "SMALL_CHAR_COLLAPSE",
+  "payload": {
+    "exact_hits": [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        12
+      ]
+    ],
+    "tested_pairs": 48
+  },
+  "sha256": "7e54ee0e9cdab5fa9af441047474aec47127fe8349194180222835b9f116e776",
+  "verified": true
+}

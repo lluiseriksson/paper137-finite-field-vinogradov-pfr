@@ -1,0 +1,10 @@
+{
+  "certificate_id": "C08_coprime_auxiliary_field_lcm_closure",
+  "mode": "DISCRETE_PHASE_AND_COMPOSITE_N",
+  "payload": {
+    "all_closed": true,
+    "pairs_verified": 552
+  },
+  "sha256": "0efeffd7b3d09530addea8df35d08b1ab217f14bd2e8150b9142cc75f912c787",
+  "verified": true
+}

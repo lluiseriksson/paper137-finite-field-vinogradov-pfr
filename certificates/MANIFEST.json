@@ -1,0 +1,98 @@
+{
+  "ast_audit": {
+    "file": "verify_vinogradov_pfr.py",
+    "violations": 0,
+    "zero_float_ast_clean": true
+  },
+  "certificates": [
+    {
+      "certificate_id": "C01_char2_universal_half_collapse",
+      "mode": "SMALL_CHAR_COLLAPSE",
+      "sha256": "c1a624da3bfb394197103d46059c4bf5d71ec36ae6686b614f01b86dafdee61a"
+    },
+    {
+      "certificate_id": "C02_small_char_exact_threshold_table",
+      "mode": "SMALL_CHAR_COLLAPSE",
+      "sha256": "21beb011c59191ee8c2702dd9b78a96b92914e380a4c74bceccde836c1d8f539"
+    },
+    {
+      "certificate_id": "C03_trace_nullification_F16_F32_F64_F9",
+      "mode": "SMALL_CHAR_COLLAPSE",
+      "sha256": "01d388bf7d0fd2112fa29928933b3deabd871a3340832042446c4ec87e869e2f"
+    },
+    {
+      "certificate_id": "C04_kp_le_half_iff_char2_even",
+      "mode": "SMALL_CHAR_COLLAPSE",
+      "sha256": "7e54ee0e9cdab5fa9af441047474aec47127fe8349194180222835b9f116e776"
+    },
+    {
+      "certificate_id": "C05_discrete_phase_R_and_f64_stabilizer",
+      "mode": "DISCRETE_PHASE_AND_COMPOSITE_N",
+      "sha256": "35eb5c2cac5e99ca231c4b71c5e5175aa89547b1e4cfd16e21ddf9a9f4b9b05a"
+    },
+    {
+      "certificate_id": "C06_composite_n_subfield_barrier_table",
+      "mode": "DISCRETE_PHASE_AND_COMPOSITE_N",
+      "sha256": "1dbfc87bbd7b7ce9167af72aa449adf66a1fdb1b84c64c17a20160f82bd41c81"
+    },
+    {
+      "certificate_id": "C07_hlx_stabilizer_defect_grid",
+      "mode": "DISCRETE_PHASE_AND_COMPOSITE_N",
+      "sha256": "a76356c0f01773ac15324e625183fe20f8760d2d281349b3e67f55d7e3faa01c"
+    },
+    {
+      "certificate_id": "C08_coprime_auxiliary_field_lcm_closure",
+      "mode": "DISCRETE_PHASE_AND_COMPOSITE_N",
+      "sha256": "0efeffd7b3d09530addea8df35d08b1ab217f14bd2e8150b9142cc75f912c787"
+    },
+    {
+      "certificate_id": "C09_pfr_decoupled_optimization_k2_to_10",
+      "mode": "PFR_FLATTENING_OPTIMIZATION",
+      "sha256": "f3fc71aaa5be631b76ab0efd481648d2b7e09955e848853945ac143a67a86b26"
+    },
+    {
+      "certificate_id": "C10_pareto_curve_eta_gain_vs_lewko",
+      "mode": "PFR_FLATTENING_OPTIMIZATION",
+      "sha256": "ab6c0cd03acc7be64d310981371d448bf45b01c8a058437ac63dc82869d5397f"
+    },
+    {
+      "certificate_id": "C11_discrete_cauchy_schwarz_and_flattening_Q",
+      "mode": "PFR_FLATTENING_OPTIMIZATION",
+      "sha256": "acb4d1fab80b7843dda247e5233f8ba364e8dacb84b29a6335214c32344da5a5"
+    },
+    {
+      "certificate_id": "C12_wan_zhang_prime_threshold_table",
+      "mode": "PFR_FLATTENING_OPTIMIZATION",
+      "sha256": "51e12b7ae369136e5970bac4c3c94125a9ea4fbcccfdaaa1b173a8233af00a85"
+    },
+    {
+      "certificate_id": "C13_char2_P2_affine_span_defect_F32",
+      "mode": "AFFINE_SPAN_AND_TV_BRIDGE",
+      "sha256": "0732b35d1ca7de7c8032b889a6bdbc003335731266bcf1af121aedbdc9fedc74"
+    },
+    {
+      "certificate_id": "C14_finite_difference_small_char_vanishing",
+      "mode": "AFFINE_SPAN_AND_TV_BRIDGE",
+      "sha256": "cfc72cfdc83ec1d989b8cf7a2dc574127b4d535d0903df4f90547f6674a31b0a"
+    },
+    {
+      "certificate_id": "C15_exact_tv_rectangle_bias_identities",
+      "mode": "AFFINE_SPAN_AND_TV_BRIDGE",
+      "sha256": "c1e6f8cafabe7a41ff1c25914869804050de865d497d3aa19963451895d3dcb2"
+    },
+    {
+      "certificate_id": "C16_paper137_master_summary",
+      "mode": "AFFINE_SPAN_AND_TV_BRIDGE",
+      "sha256": "82babc89717fabf86fb28ceba5aedb2451264f4928cebc3d4c2bfb4b1b6b9a02"
+    }
+  ],
+  "manifest_sha256": "02a948beb8d6b320df4992d6e73821e5bbb21efcafe7394d61b6991c6773b2ea",
+  "modes": [
+    "AFFINE_SPAN_AND_TV_BRIDGE",
+    "DISCRETE_PHASE_AND_COMPOSITE_N",
+    "PFR_FLATTENING_OPTIMIZATION",
+    "SMALL_CHAR_COLLAPSE"
+  ],
+  "paper": "Paper 137: Small-Characteristic Collapse, Composite-Degree Defects, and PFR Optimization for Finite-Field Vinogradov Systems",
+  "total_certificates": 16
+}

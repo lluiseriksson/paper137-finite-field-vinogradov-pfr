@@ -1,0 +1,29 @@
+{
+  "certificate_id": "C12_wan_zhang_prime_threshold_table",
+  "mode": "PFR_FLATTENING_OPTIMIZATION",
+  "payload": {
+    "k2_exact_threshold": 46656000000,
+    "rows": [
+      {
+        "24k+12": 60,
+        "exponent_k_k1": 6,
+        "k": 2,
+        "min_prime_digits": 11
+      },
+      {
+        "24k+12": 84,
+        "exponent_k_k1": 12,
+        "k": 3,
+        "min_prime_digits": 24
+      },
+      {
+        "24k+12": 108,
+        "exponent_k_k1": 20,
+        "k": 4,
+        "min_prime_digits": 41
+      }
+    ]
+  },
+  "sha256": "51e12b7ae369136e5970bac4c3c94125a9ea4fbcccfdaaa1b173a8233af00a85",
+  "verified": true
+}

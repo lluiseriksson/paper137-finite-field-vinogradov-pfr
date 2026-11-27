@@ -1,0 +1,10 @@
+{
+  "certificate_id": "C15_exact_tv_rectangle_bias_identities",
+  "mode": "AFFINE_SPAN_AND_TV_BRIDGE",
+  "payload": {
+    "all_exact": true,
+    "tuples_verified": 6
+  },
+  "sha256": "c1e6f8cafabe7a41ff1c25914869804050de865d497d3aa19963451895d3dcb2",
+  "verified": true
+}

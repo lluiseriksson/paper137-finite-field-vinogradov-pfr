@@ -1,0 +1,41 @@
+{
+  "certificate_id": "C13_char2_P2_affine_span_defect_F32",
+  "mode": "AFFINE_SPAN_AND_TV_BRIDGE",
+  "payload": {
+    "field": "F_{2^5}",
+    "rows": [
+      {
+        "char2_bound": 1,
+        "exact_dim_F2": 0,
+        "h": 1,
+        "odd_p_prop26": 1
+      },
+      {
+        "char2_bound": 4,
+        "exact_dim_F2": 2,
+        "h": 2,
+        "odd_p_prop26": 5
+      },
+      {
+        "char2_bound": 4,
+        "exact_dim_F2": 4,
+        "h": 3,
+        "odd_p_prop26": 5
+      },
+      {
+        "char2_bound": 4,
+        "exact_dim_F2": 4,
+        "h": 4,
+        "odd_p_prop26": 5
+      },
+      {
+        "char2_bound": 4,
+        "exact_dim_F2": 4,
+        "h": 5,
+        "odd_p_prop26": 5
+      }
+    ]
+  },
+  "sha256": "0732b35d1ca7de7c8032b889a6bdbc003335731266bcf1af121aedbdc9fedc74",
+  "verified": true
+}

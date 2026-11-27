@@ -1,0 +1,95 @@
+{
+  "certificate_id": "C09_pfr_decoupled_optimization_k2_to_10",
+  "mode": "PFR_FLATTENING_OPTIMIZATION",
+  "payload": {
+    "k_range": [
+      2,
+      10
+    ],
+    "rows": [
+      {
+        "D": 3,
+        "eta_lewko_at_1_over_k": "5/24",
+        "eta_opt_at_1_over_k": "13/48",
+        "k": 2,
+        "strict_t_halving": true,
+        "t_coeff_lewko": "72",
+        "t_coeff_opt_exact": "61/2"
+      },
+      {
+        "D": 6,
+        "eta_lewko_at_1_over_k": "11/48",
+        "eta_opt_at_1_over_k": "7/24",
+        "k": 3,
+        "strict_t_halving": true,
+        "t_coeff_lewko": "192",
+        "t_coeff_opt_exact": "86"
+      },
+      {
+        "D": 10,
+        "eta_lewko_at_1_over_k": "19/80",
+        "eta_opt_at_1_over_k": "3/10",
+        "k": 4,
+        "strict_t_halving": true,
+        "t_coeff_lewko": "400",
+        "t_coeff_opt_exact": "184"
+      },
+      {
+        "D": 15,
+        "eta_lewko_at_1_over_k": "29/120",
+        "eta_opt_at_1_over_k": "73/240",
+        "k": 5,
+        "strict_t_halving": true,
+        "t_coeff_lewko": "720",
+        "t_coeff_opt_exact": "673/2"
+      },
+      {
+        "D": 21,
+        "eta_lewko_at_1_over_k": "41/168",
+        "eta_opt_at_1_over_k": "103/336",
+        "k": 6,
+        "strict_t_halving": true,
+        "t_coeff_lewko": "1176",
+        "t_coeff_opt_exact": "1111/2"
+      },
+      {
+        "D": 28,
+        "eta_lewko_at_1_over_k": "55/224",
+        "eta_opt_at_1_over_k": "69/224",
+        "k": 7,
+        "strict_t_halving": true,
+        "t_coeff_lewko": "1792",
+        "t_coeff_opt_exact": "853"
+      },
+      {
+        "D": 36,
+        "eta_lewko_at_1_over_k": "71/288",
+        "eta_opt_at_1_over_k": "89/288",
+        "k": 8,
+        "strict_t_halving": true,
+        "t_coeff_lewko": "2592",
+        "t_coeff_opt_exact": "1241"
+      },
+      {
+        "D": 45,
+        "eta_lewko_at_1_over_k": "89/360",
+        "eta_opt_at_1_over_k": "223/720",
+        "k": 9,
+        "strict_t_halving": true,
+        "t_coeff_lewko": "3600",
+        "t_coeff_opt_exact": "3463/2"
+      },
+      {
+        "D": 55,
+        "eta_lewko_at_1_over_k": "109/440",
+        "eta_opt_at_1_over_k": "273/880",
+        "k": 10,
+        "strict_t_halving": true,
+        "t_coeff_lewko": "4840",
+        "t_coeff_opt_exact": "4673/2"
+      }
+    ]
+  },
+  "sha256": "f3fc71aaa5be631b76ab0efd481648d2b7e09955e848853945ac143a67a86b26",
+  "verified": true
+}

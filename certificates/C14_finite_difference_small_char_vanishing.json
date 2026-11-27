@@ -1,0 +1,10 @@
+{
+  "certificate_id": "C14_finite_difference_small_char_vanishing",
+  "mode": "AFFINE_SPAN_AND_TV_BRIDGE",
+  "payload": {
+    "p2_d2_vanishes_all_8": true,
+    "p3_d3_vanishes_all_81": true
+  },
+  "sha256": "cfc72cfdc83ec1d989b8cf7a2dc574127b4d535d0903df4f90547f6674a31b0a",
+  "verified": true
+}

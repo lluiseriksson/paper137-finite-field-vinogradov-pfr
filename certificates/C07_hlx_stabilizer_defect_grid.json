@@ -1,0 +1,11 @@
+{
+  "certificate_id": "C07_hlx_stabilizer_defect_grid",
+  "mode": "DISCRETE_PHASE_AND_COMPOSITE_N",
+  "payload": {
+    "max_defect": 20,
+    "min_defect": 1,
+    "pairs_verified": 20
+  },
+  "sha256": "a76356c0f01773ac15324e625183fe20f8760d2d281349b3e67f55d7e3faa01c",
+  "verified": true
+}

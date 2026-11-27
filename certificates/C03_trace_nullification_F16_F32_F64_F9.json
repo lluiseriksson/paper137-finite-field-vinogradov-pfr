@@ -1,0 +1,14 @@
+{
+  "certificate_id": "C03_trace_nullification_F16_F32_F64_F9",
+  "mode": "SMALL_CHAR_COLLAPSE",
+  "payload": {
+    "f9_char3_cubic_annihilated": true,
+    "gf2_degrees_nullified": [
+      4,
+      5,
+      6
+    ]
+  },
+  "sha256": "01d388bf7d0fd2112fa29928933b3deabd871a3340832042446c4ec87e869e2f",
+  "verified": true
+}

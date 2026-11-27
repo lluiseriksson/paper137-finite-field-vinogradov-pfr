@@ -1,0 +1,50 @@
+{
+  "certificate_id": "C06_composite_n_subfield_barrier_table",
+  "mode": "DISCRETE_PHASE_AND_COMPOSITE_N",
+  "payload": {
+    "composite_n_rows": [
+      {
+        "blocked_rate_threshold": "1/2",
+        "n": 4,
+        "p_min": 2
+      },
+      {
+        "blocked_rate_threshold": "1/2",
+        "n": 6,
+        "p_min": 2
+      },
+      {
+        "blocked_rate_threshold": "1/2",
+        "n": 8,
+        "p_min": 2
+      },
+      {
+        "blocked_rate_threshold": "1/3",
+        "n": 9,
+        "p_min": 3
+      },
+      {
+        "blocked_rate_threshold": "1/2",
+        "n": 10,
+        "p_min": 2
+      },
+      {
+        "blocked_rate_threshold": "1/2",
+        "n": 12,
+        "p_min": 2
+      },
+      {
+        "blocked_rate_threshold": "1/2",
+        "n": 14,
+        "p_min": 2
+      },
+      {
+        "blocked_rate_threshold": "1/3",
+        "n": 15,
+        "p_min": 3
+      }
+    ]
+  },
+  "sha256": "1dbfc87bbd7b7ce9167af72aa449adf66a1fdb1b84c64c17a20160f82bd41c81",
+  "verified": true
+}
